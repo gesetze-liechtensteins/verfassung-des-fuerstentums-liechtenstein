@@ -124,6 +124,7 @@
 - [Art. 107](art-107.md)
 - [Art. 108](art-108.md)
 - [Art. 109](art-109.md)
+- [Art. 109bis](art-109bis.md)
 - [VIII. Hauptstück · Vom Gemeindewesen](weitere/VIII.-Hauptstück.md)
 - [Art. 110](art-110.md)
 - [IX. Hauptstück · Verfassungsgewähr und Schlussbestimmungen](weitere/IX.-Hauptstück.md)
