@@ -125,6 +125,7 @@
 - [Art. 109bis](art-109bis.md)
 - [VIII. Hauptstück · Vom Gemeindewesen](weitere/VIII.-Hauptstück.md)
 - [Art. 110](art-110.md)
+- [Art. 110bis](art-110bis.md)
 - [IX. Hauptstück · Verfassungsgewähr und Schlussbestimmungen](weitere/IX.-Hauptstück.md)
 - [Art. 111](art-111.md)
 - [Art. 112](art-112.md)
