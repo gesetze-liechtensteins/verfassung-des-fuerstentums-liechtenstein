@@ -17,6 +17,7 @@
 - [Art. 11](art-011.md)
 - [Art. 12](art-012.md)
 - [Art. 13](art-013.md)
+- [Art. 13bis](art-013bis.md)
 - [III. Hauptstück · Von den Staatsaufgaben](weitere/III.-Hauptstück.md)
 - [Art. 14](art-014.md)
 - [Art. 15](art-015.md)
