@@ -132,3 +132,4 @@
 - [Art. 113](art-113.md)
 - [Art. 114](art-114.md)
 - [Schlussformel](weitere/Schlussformel.md)
+- [Kundmachung vom 6. Juni 1929 \Auslegung von Verfassungsbestimmungen\](weitere/Übergangsbestimmungen-LGBl.-1929-Nr.-5.md)
