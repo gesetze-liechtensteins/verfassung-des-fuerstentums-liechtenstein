@@ -75,6 +75,7 @@
 - [Art. 64](art-064.md)
 - [Art. 65](art-065.md)
 - [Art. 66](art-066.md)
+- [Art. 66bis](art-066bis.md)
 - [Art. 67](art-067.md)
 - [Art. 68](art-068.md)
 - [Art. 69](art-069.md)
