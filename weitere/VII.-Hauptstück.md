@@ -1,1 +1,1 @@
-## VII. Hauptstück · Von den Behörden
+## VII. Hauptstück · Von der Regierung

@@ -1,1 +1,1 @@
-## IX. Hauptstück · Verfassungsgewähr und Schlussbestimmungen
+## IX. Hauptstück · Von den Behörden und Staatsbediensteten

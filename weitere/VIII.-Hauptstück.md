@@ -1,1 +1,1 @@
-## VIII. Hauptstück · Vom Gemeindewesen
+## VIII. Hauptstück · Von den Gerichten
