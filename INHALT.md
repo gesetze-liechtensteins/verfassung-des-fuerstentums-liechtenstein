@@ -105,7 +105,6 @@
 - [Art. 93](art-093.md)
 - [Art. 94](art-094.md)
 - [B. · Der Landesschulrat](weitere/VII.-Hauptstück-Abschnitt-B.md)
-- [Art. 95](art-095.md)
 - [C. · Die Verwaltungsbeschwerde-Instanz](weitere/VII.-Hauptstück-Abschnitt-C.md)
 - [Art. 97](art-097.md)
 - [Art. 98](art-098.md)
