@@ -133,3 +133,4 @@
 - [Art. 114](art-114.md)
 - [Schlussformel](weitere/Schlussformel.md)
 - [Kundmachung vom 6. Juni 1929 \Auslegung von Verfassungsbestimmungen\](weitere/Übergangsbestimmungen-LGBl.-1929-Nr.-5.md)
+- [Verfassungsgesetz vom 17. Dezember 1970 betreffend die authentische Interpretation des Begriffs "Landesangehörige"](weitere/Übergangsbestimmungen-LGBl.-1971-Nr.-22.md)
