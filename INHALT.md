@@ -114,6 +114,7 @@
 - [Art. 98](art-098.md)
 - [D. · Die Rechtspflege](weitere/VII.-Hauptstück-Abschnitt-D.md)
 - [Art. 99](art-099.md)
+- [Art. 99bis](art-099bis.md)
 - [Art. 100](art-100.md)
 - [Art. 101](art-101.md)
 - [Art. 102](art-102.md)
