@@ -35,6 +35,8 @@
 - [Art. 26](art-026.md)
 - [Art. 27](art-027.md)
 - [IV. Hauptstück · Von den allgemeinen Rechten und Pflichten der Landesangehörigen](weitere/IV.-Hauptstück.md)
+- [Art. 27bis](art-027bis.md)
+- [Art. 27ter](art-027ter.md)
 - [Art. 28](art-028.md)
 - [Art. 29](art-029.md)
 - [Art. 30](art-030.md)
