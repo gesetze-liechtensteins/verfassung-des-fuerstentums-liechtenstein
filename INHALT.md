@@ -120,7 +120,7 @@
 - [Art. 99](art-099.md)
 - [Art. 100](art-100.md)
 - [Art. 101](art-101.md)
-- [C. · Der Verwaltungsgerichtshof](weitere/VIII.-Hauptstück-Abschnitt-C.md)
+- [C. · Der Oberste Gerichtshof als Verwaltungsgerichtshof](weitere/VIII.-Hauptstück-Abschnitt-C.md)
 - [Art. 102](art-102.md)
 - [Art. 103](art-103.md)
 - [D. · Der Staatsgerichtshof](weitere/VIII.-Hauptstück-Abschnitt-D.md)
@@ -141,3 +141,4 @@
 - [Art. 114](art-114.md)
 - [Art. 115](art-115.md)
 - [Schlussformel](weitere/Schlussformel.md)
+- [Verfassungsgesetz vom 8. November 2024 über die Abänderung der Verfassung vom 5. Oktober 1921](weitere/Übergangsbestimmungen-LGBl.-2025-Nr.-15.md)

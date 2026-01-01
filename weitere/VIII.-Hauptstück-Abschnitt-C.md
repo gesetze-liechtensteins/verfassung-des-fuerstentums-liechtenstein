@@ -1,1 +1,1 @@
-## C. · Der Verwaltungsgerichtshof
+## C. · Der Oberste Gerichtshof als Verwaltungsgerichtshof
